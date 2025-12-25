@@ -1,0 +1,23 @@
+{
+  "name": "flowmingo-predictive-hiring",
+  "version": "1.0.0",
+  "description": "Flowmingo Predictive Hiring Analytics - AI-powered recruitment decision support system",
+  "scripts": {
+    "install-deps": "python -m pip install streamlit pandas numpy plotly scikit-learn matplotlib openpyxl reportlab",
+    "start": "python -m streamlit run app.py",
+    "run": "python -m streamlit run app.py",
+    "dev": "python -m streamlit run app.py --server.port 8501",
+    "run:port": "python -m streamlit run app.py --server.port",
+    "check": "python -c \"import streamlit; import pandas; import numpy; import plotly; print('All dependencies installed!')\""
+  },
+  "keywords": [
+    "streamlit",
+    "machine-learning",
+    "hiring",
+    "analytics",
+    "recruitment"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+

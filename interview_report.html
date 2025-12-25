@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flowmingo Interview Evaluation Report</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #e4e4e4;
+            min-height: 100vh;
+            padding: 2rem;
+        }
+        .container { max-width: 1200px; margin: 0 auto; }
+        .header { 
+            text-align: center; 
+            padding: 2rem;
+            background: rgba(255,255,255,0.05);
+            border-radius: 16px;
+            margin-bottom: 2rem;
+        }
+        .header h1 { 
+            color: #667eea; 
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        .header .meta { color: #888; font-size: 0.9rem; }
+        .candidate-card {
+            background: rgba(255,255,255,0.08);
+            border-radius: 16px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-left: 4px solid #667eea;
+        }
+        .candidate-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        .candidate-name { font-size: 1.8rem; color: #fff; }
+        .score-badge {
+            padding: 0.75rem 1.5rem;
+            border-radius: 25px;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+        .score-high { background: #10b981; color: #fff; }
+        .score-medium { background: #f59e0b; color: #fff; }
+        .score-low { background: #ef4444; color: #fff; }
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+        .info-item {
+            background: rgba(255,255,255,0.05);
+            padding: 1rem;
+            border-radius: 8px;
+        }
+        .info-label { color: #888; font-size: 0.8rem; text-transform: uppercase; }
+        .info-value { color: #fff; font-size: 1.1rem; margin-top: 0.25rem; }
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+        .metric-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 1.25rem;
+            border-radius: 12px;
+            text-align: center;
+        }
+        .metric-value { font-size: 1.8rem; font-weight: bold; color: #fff; }
+        .metric-label { font-size: 0.8rem; color: rgba(255,255,255,0.8); margin-top: 0.25rem; }
+        .recommendation {
+            padding: 1rem 1.5rem;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+        .rec-hire { background: rgba(16, 185, 129, 0.2); border: 1px solid #10b981; }
+        .rec-consider { background: rgba(245, 158, 11, 0.2); border: 1px solid #f59e0b; }
+        .rec-reject { background: rgba(239, 68, 68, 0.2); border: 1px solid #ef4444; }
+        .questions-section h3 { color: #667eea; margin-bottom: 1rem; }
+        .question-item {
+            background: rgba(255,255,255,0.03);
+            padding: 1.25rem;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            border-left: 3px solid #667eea;
+        }
+        .question-text { color: #fff; font-weight: 500; margin-bottom: 0.75rem; }
+        .answer-text { 
+            color: #a0a0a0; 
+            padding: 0.75rem;
+            background: rgba(0,0,0,0.2);
+            border-radius: 6px;
+            margin-bottom: 0.5rem;
+        }
+        .question-meta { display: flex; gap: 1.5rem; font-size: 0.85rem; color: #888; }
+        .videos-section {
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+        .video-item {
+            display: inline-block;
+            background: rgba(102, 126, 234, 0.2);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            margin: 0.25rem;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📊 Interview Evaluation Report</h1>
+            <p class="meta">Generated: 2025-12-25T12:19:25.963573 | Total Interviews: 6</p>
+        </div>
+
+        <div class="candidate-card">
+            <div class="candidate-header">
+                <h2 class="candidate-name">👤 ali khan</h2>
+                <span class="score-badge score-low">2.5/100</span>
+            </div>
+            
+            <div class="info-grid">
+                <div class="info-item">
+                    <div class="info-label">Candidate ID</div>
+                    <div class="info-value">ali khan</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Role</div>
+                    <div class="info-value">Software Engineer</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Department</div>
+                    <div class="info-value">Engineering</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Interview Type</div>
+                    <div class="info-value">Technical</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Interview Date</div>
+                    <div class="info-value">2025-12-25 10:31:34</div>
+                </div>
+            </div>
+            
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-value">0/1</div>
+                    <div class="metric-label">Questions Answered</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">0.0%</div>
+                    <div class="metric-label">Completion Rate</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">120.0s</div>
+                    <div class="metric-label">Avg Response Time</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">0.0</div>
+                    <div class="metric-label">Response Quality</div>
+                </div>
+            </div>
+            
+            <div class="recommendation rec-reject">
+                🎯 [DO NOT HIRE] - Below expectations
+            </div>
+            
+            <div class="questions-section">
+                <h3>📝 Question Details</h3>
+
+                <div class="question-item">
+                    <div class="question-text">Q1: What is your experience with cloud platforms like AWS or Azure?</div>
+                    <div class="answer-text"><em>No response recorded</em></div>
+                    <div class="question-meta">
+                        <span>⏱️ Duration: 120.0s</span>
+                        <span>📊 Score: 0/100</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="candidate-card">
+            <div class="candidate-header">
+                <h2 class="candidate-name">👤 ll</h2>
+                <span class="score-badge score-low">24.2/100</span>
+            </div>
+            
+            <div class="info-grid">
+                <div class="info-item">
+                    <div class="info-label">Candidate ID</div>
+                    <div class="info-value">Mohsin</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Role</div>
+                    <div class="info-value">Full Stack Developer</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Department</div>
+                    <div class="info-value">Engineering</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Interview Type</div>
+                    <div class="info-value">Technical</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Interview Date</div>
+                    <div class="info-value">2025-12-24 10:29:10</div>
+                </div>
+            </div>
+            
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-value">1/2</div>
+                    <div class="metric-label">Questions Answered</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">50.0%</div>
+                    <div class="metric-label">Completion Rate</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">10.0s</div>
+                    <div class="metric-label">Avg Response Time</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">6.0</div>
+                    <div class="metric-label">Response Quality</div>
+                </div>
+            </div>
+            
+            <div class="recommendation rec-reject">
+                🎯 [DO NOT HIRE] - Below expectations
+            </div>
+            
+            <div class="questions-section">
+                <h3>📝 Question Details</h3>
+
+                <div class="question-item">
+                    <div class="question-text">Q1: Explain the difference between supervised and unsupervised learning.</div>
+                    <div class="answer-text"><em>No response recorded</em></div>
+                    <div class="question-meta">
+                        <span>⏱️ Duration: 12.0s</span>
+                        <span>📊 Score: 0/100</span>
+                    </div>
+                </div>
+
+                <div class="question-item">
+                    <div class="question-text">Q2: What is your experience with cloud platforms like AWS or Azure?</div>
+                    <div class="answer-text">question number 2 this is answer</div>
+                    <div class="question-meta">
+                        <span>⏱️ Duration: 8.0s</span>
+                        <span>📊 Score: 12/100</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="candidate-card">
+            <div class="candidate-header">
+                <h2 class="candidate-name">👤 Mohsin</h2>
+                <span class="score-badge score-low">17.8/100</span>
+            </div>
+            
+            <div class="info-grid">
+                <div class="info-item">
+                    <div class="info-label">Candidate ID</div>
+                    <div class="info-value">CAND_0099</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Role</div>
+                    <div class="info-value">Software Engineer</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Department</div>
+                    <div class="info-value">Engineering</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Interview Type</div>
+                    <div class="info-value">Technical</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Interview Date</div>
+                    <div class="info-value">2025-12-24 10:36:55</div>
+                </div>
+            </div>
+            
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-value">1/3</div>
+                    <div class="metric-label">Questions Answered</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">33.3%</div>
+                    <div class="metric-label">Completion Rate</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">9.7s</div>
+                    <div class="metric-label">Avg Response Time</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">1.7</div>
+                    <div class="metric-label">Response Quality</div>
+                </div>
+            </div>
+            
+            <div class="recommendation rec-reject">
+                🎯 [DO NOT HIRE] - Below expectations
+            </div>
+            
+            <div class="questions-section">
+                <h3>📝 Question Details</h3>
+
+                <div class="question-item">
+                    <div class="question-text">Q1: Explain the difference between supervised and unsupervised learning.</div>
+                    <div class="answer-text"><em>No response recorded</em></div>
+                    <div class="question-meta">
+                        <span>⏱️ Duration: 16.7s</span>
+                        <span>📊 Score: 0/100</span>
+                    </div>
+                </div>
+
+                <div class="question-item">
+                    <div class="question-text">Q2: What is your experience with cloud platforms like AWS or Azure?</div>
+                    <div class="answer-text"><em>No response recorded</em></div>
+                    <div class="question-meta">
+                        <span>⏱️ Duration: 10.5s</span>
+                        <span>📊 Score: 0/100</span>
+                    </div>
+                </div>
+
+                <div class="question-item">
+                    <div class="question-text">Q3: How do you approach debugging a complex production issue?</div>
+                    <div class="answer-text">answer it answer it</div>
+                    <div class="question-meta">
+                        <span>⏱️ Duration: 2.0s</span>
+                        <span>📊 Score: 5/100</span>
+                    </div>
+                </div>
+
+            <div class="videos-section">
+                <h4>📹 Video Recordings</h4>
+
+                <span class="video-item">🎥 ll_Q2_video.webm (2.81 MB)</span>
+
+                <span class="video-item">🎥 Mohsin_Q2_video.webm (1.66 MB)</span>
+
+            </div>
+
+            </div>
+        </div>
+
+        <div class="candidate-card">
+            <div class="candidate-header">
+                <h2 class="candidate-name">👤 Rao</h2>
+                <span class="score-badge score-low">10.0/100</span>
+            </div>
+            
+            <div class="info-grid">
+                <div class="info-item">
+                    <div class="info-label">Candidate ID</div>
+                    <div class="info-value">31D403B3</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Role</div>
+                    <div class="info-value">Software Engineer</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Department</div>
+                    <div class="info-value">Engineering</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Interview Type</div>
+                    <div class="info-value">Technical</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Interview Date</div>
+                    <div class="info-value">2025-12-25 10:11:37</div>
+                </div>
+            </div>
+            
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-value">0/2</div>
+                    <div class="metric-label">Questions Answered</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">0.0%</div>
+                    <div class="metric-label">Completion Rate</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">10.1s</div>
+                    <div class="metric-label">Avg Response Time</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">0.0</div>
+                    <div class="metric-label">Response Quality</div>
+                </div>
+            </div>
+            
+            <div class="recommendation rec-reject">
+                🎯 [DO NOT HIRE] - Below expectations
+            </div>
+            
+            <div class="questions-section">
+                <h3>📝 Question Details</h3>
+
+                <div class="question-item">
+                    <div class="question-text">Q1: What are the SOLID principles in object-oriented programming?</div>
+                    <div class="answer-text"><em>No response recorded</em></div>
+                    <div class="question-meta">
+                        <span>⏱️ Duration: 7.6s</span>
+                        <span>📊 Score: 0/100</span>
+                    </div>
+                </div>
+
+                <div class="question-item">
+                    <div class="question-text">Q2: name batobapna</div>
+                    <div class="answer-text"><em>No response recorded</em></div>
+                    <div class="question-meta">
+                        <span>⏱️ Duration: 12.6s</span>
+                        <span>📊 Score: 0/100</span>
+                    </div>
+                </div>
+
+            <div class="videos-section">
+                <h4>📹 Video Recordings</h4>
+
+                <span class="video-item">🎥 Rao_Q1_video.webm (0.61 MB)</span>
+
+                <span class="video-item">🎥 Rao_Q2_video.webm (1.57 MB)</span>
+
+            </div>
+
+            </div>
+        </div>
+
+        <div class="candidate-card">
+            <div class="candidate-header">
+                <h2 class="candidate-name">👤 sfsa</h2>
+                <span class="score-badge score-low">26.8/100</span>
+            </div>
+            
+            <div class="info-grid">
+                <div class="info-item">
+                    <div class="info-label">Candidate ID</div>
+                    <div class="info-value">CAND_0099</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Role</div>
+                    <div class="info-value">Software Engineer</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Department</div>
+                    <div class="info-value">Engineering</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Interview Type</div>
+                    <div class="info-value">Technical</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Interview Date</div>
+                    <div class="info-value">2025-12-24 10:27:36</div>
+                </div>
+            </div>
+            
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-value">2/3</div>
+                    <div class="metric-label">Questions Answered</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">66.7%</div>
+                    <div class="metric-label">Completion Rate</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">9.0s</div>
+                    <div class="metric-label">Avg Response Time</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">5.0</div>
+                    <div class="metric-label">Response Quality</div>
+                </div>
+            </div>
+            
+            <div class="recommendation rec-reject">
+                🎯 [DO NOT HIRE] - Below expectations
+            </div>
+            
+            <div class="questions-section">
+                <h3>📝 Question Details</h3>
+
+                <div class="question-item">
+                    <div class="question-text">Q1: What is your understanding of microservices architecture?</div>
+                    <div class="answer-text"><em>No response recorded</em></div>
+                    <div class="question-meta">
+                        <span>⏱️ Duration: 7.0s</span>
+                        <span>📊 Score: 0/100</span>
+                    </div>
+                </div>
+
+                <div class="question-item">
+                    <div class="question-text">Q2: Describe a challenging technical problem you solved recently.</div>
+                    <div class="answer-text">Maine to koi aisa koi baat nahin kiya Kyunki maine abhi Kam Nahin kar raha main to Abhi learning case mein hun</div>
+                    <div class="question-meta">
+                        <span>⏱️ Duration: 7.0s</span>
+                        <span>📊 Score: 5/100</span>
+                    </div>
+                </div>
+
+                <div class="question-item">
+                    <div class="question-text">Q3: What is your experience with cloud platforms like AWS or Azure?</div>
+                    <div class="answer-text">cloud Hote Hain Jo Badal Hote Hain To badalon Mein platform banaa sakte hain aap matlab bad Mein Jaise Logon Ko soch rahe hain ki Chand per Ghar banana hai</div>
+                    <div class="question-meta">
+                        <span>⏱️ Duration: 13.0s</span>
+                        <span>📊 Score: 10/100</span>
+                    </div>
+                </div>
+
+            <div class="videos-section">
+                <h4>📹 Video Recordings</h4>
+
+                <span class="video-item">🎥 sfsa_Q1_video.webm (11.81 MB)</span>
+
+                <span class="video-item">🎥 sfsa_Q2_video.webm (3.37 MB)</span>
+
+                <span class="video-item">🎥 sfsa_Q3_video.webm (3.88 MB)</span>
+
+            </div>
+
+            </div>
+        </div>
+
+        <div class="candidate-card">
+            <div class="candidate-header">
+                <h2 class="candidate-name">👤 Umer</h2>
+                <span class="score-badge score-low">44.8/100</span>
+            </div>
+            
+            <div class="info-grid">
+                <div class="info-item">
+                    <div class="info-label">Candidate ID</div>
+                    <div class="info-value">Rao</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Role</div>
+                    <div class="info-value">Business Analyst</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Department</div>
+                    <div class="info-value">Business</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Interview Type</div>
+                    <div class="info-value">Behavioral</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Interview Date</div>
+                    <div class="info-value">2025-12-25 09:41:47</div>
+                </div>
+            </div>
+            
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-value">5/5</div>
+                    <div class="metric-label">Questions Answered</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">100.0%</div>
+                    <div class="metric-label">Completion Rate</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">17.4s</div>
+                    <div class="metric-label">Avg Response Time</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">21.2</div>
+                    <div class="metric-label">Response Quality</div>
+                </div>
+            </div>
+            
+            <div class="recommendation rec-reject">
+                🎯 [DO NOT HIRE] - Below expectations
+            </div>
+            
+            <div class="questions-section">
+                <h3>📝 Question Details</h3>
+
+                <div class="question-item">
+                    <div class="question-text">Q1: Describe a situation where you had to meet a tight deadline.</div>
+                    <div class="answer-text">when I was working on a project and my boss ask me to complete this project in the 30 days but it is a 40 days project so I will manage it by the working at extra hours so that I have meet the deadline</div>
+                    <div class="question-meta">
+                        <span>⏱️ Duration: 20.0s</span>
+                        <span>📊 Score: 24/100</span>
+                    </div>
+                </div>
+
+                <div class="question-item">
+                    <div class="question-text">Q2: How do you prioritize tasks when working on multiple projects?</div>
+                    <div class="answer-text">so hybridize the my task as per the task possibilities or the task priority for example if the torque is high priority than I will do it in the first attempt if the task is a lower priority then I will do it in the second phase</div>
+                    <div class="question-meta">
+                        <span>⏱️ Duration: 22.0s</span>
+                        <span>📊 Score: 28/100</span>
+                    </div>
+                </div>
+
+                <div class="question-item">
+                    <div class="question-text">Q3: Describe your ideal work environment.</div>
+                    <div class="answer-text">usually I preferred to work from home and it is reduced the cost of the feeling and the time and I prefer to work from home usually</div>
+                    <div class="question-meta">
+                        <span>⏱️ Duration: 18.0s</span>
+                        <span>📊 Score: 22/100</span>
+                    </div>
+                </div>
+
+                <div class="question-item">
+                    <div class="question-text">Q4: Tell me about a time you failed and what you learned from it.</div>
+                    <div class="answer-text">actually I did a project and I got tight timelines I got fail on that so then I have learnt how to manage the work during the less period of time to complete the project</div>
+                    <div class="question-meta">
+                        <span>⏱️ Duration: 17.0s</span>
+                        <span>📊 Score: 27/100</span>
+                    </div>
+                </div>
+
+                <div class="question-item">
+                    <div class="question-text">Q5: Tell me about a time you had to work with a difficult team member.</div>
+                    <div class="answer-text">sorry I don't know the answer of this as this is not important for me I don't know the answer</div>
+                    <div class="question-meta">
+                        <span>⏱️ Duration: 10.0s</span>
+                        <span>📊 Score: 5/100</span>
+                    </div>
+                </div>
+
+            <div class="videos-section">
+                <h4>📹 Video Recordings</h4>
+
+                <span class="video-item">🎥 Umer_Q1_video.webm (6.18 MB)</span>
+
+                <span class="video-item">🎥 Umer_Q2_video.webm (6.41 MB)</span>
+
+                <span class="video-item">🎥 Umer_Q3_video.webm (4.8 MB)</span>
+
+                <span class="video-item">🎥 Umer_Q4_video.webm (4.98 MB)</span>
+
+                <span class="video-item">🎥 Umer_Q5_video.webm (3.69 MB)</span>
+
+            </div>
+
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
